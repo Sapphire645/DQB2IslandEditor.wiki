@@ -1,0 +1,75 @@
+## Here is all of the memory regions I have found as of now for the STGDAT:
+### HEADER (0x000)
+- **aerCÝ:** 0x0 - 0x5 
+- **Player Name:** 0xCD - ??? (Size not fully tested, may be 28/30?)
+### BODY (0x110) 
+//What is in *italics* is from a IoA file generated with the minimum required data.
+- *0x0-0x10: Values*
+- *0x10-0x8350: 0x24 bytes of 0x00 followed by 0x12C bytes of 0xFF (Size: 0x150size * 100pages = 0x8340)*
+- *0x8350 - 0x8AC0: 0x00 (Size: 0x770)*
+- *0x8AC0 - 0x8AD0: Values(Size: 0x10)*
+- *0x8AD0 - 0x8DF0: An area that has 4 bytes of a 0-7 counter, followed by 10 bytes of 0x64 (Size: 0x320)*
+- *0x8DF0 - 0xF565: 0x00 (Size: 0x6775)*
+- *0xF565 - 0xF585: Values (Size: 0x20)*
+- *0xF585 - 0xFF75: 0x00 (Size: 0x9F0)*
+- *0xFF75 - 0xFF8C: Values (Size: 0x18)*
+- *0xFF8C - 0x104FD: 0x00 (Size: 0x571)*
+- *0x104FD - 0x1051F: Values (Size: 0x22)*
+- *0x1051F - 0x10EA5: 0x00 (Size: 0x9A8)*
+- *0x10EA5 - 0x114BD: An area with 0x7 bytes of values, 0x8 bytes 0x00, 0x1 byte of value, 0x24 bytes of 0x00 (Size: 30pages * 0x34 = 0x618)*
+- *[...] More of 0x00 followed by 0x20ish bytes of value*
+- *0x12DD4 - 0x13014: 0xFF, 0x7F, 7 * 0x00 (Size: 0x9 * 64pages = 0x240)*
+- *0x13014 - 1310C: 0xFF separated by 8 * 0xFF (Size: 0x8 * 31pages + 0x1 = 0xF9)*
+- *0x1310D - 0x1319B: Values, (Counting up) (Size: 0x9 * 16 = 0x90)*
+- *0x1319B - 0x13E08: 0x00*
+- *0x13E09 - 0x14903: Values, default is 0xC8 0x00... (Size: 0x16 * 0x4FE?pages = 0xAFA ?)*
+- *0x14903 - 0x1537B:  Values, default is 0xCC 0x00...  (Size: 0x86 * 20 pages = 0xA78)*
+- *[...] More of 0x00 followed by 0x20ish bytes of value*
+- *0x1C018 - 0x1C01A: 0xFF 0xFF*
+- *0x1C01A - 0x24A7E: 0x00*
+- *0x24A7E- 0x24C3E: 0x00 * 8, 0xFF * 6 (Size: 0xE * 32pages = 0x1C0)*
+- *0x24C3E- 0x29100: 0x00*
+- *0x29100 - 0x29AA0: Values, default is 2 * 0x00, 5 * 0xFF (Size: 0x7 * 352pages = 0x9A0)*
+- *0x29100 - 0x29C7C: 0x00*
+- *0x29C7C- 0x2A60F: Values, default is 2 * 0x00, 5 * 0xFF (Size: 0x7 * 352pages = 0x9A0)*
+-(This repeats 2 more times, up until 2C860) //These are flags. Each island seems to have a group (ioa goes from 2 to 6, etc). Clearing them will make cutscenes play.
+- [...]
+- **Gratitude Points (Duplicate):** 0xC0ECC - 0xC0ED0 (Size: 0x4)
+- [...]
+- **STGDAT Number:** 0xC0ED6- 0xC0ED7 (Size: 0x1)
+- [...]
+- **Clock (Float):** 0xC0F50 - 0xC0F54 (Size: 0x4)
+- **Weather:** 0xC0F54 - 0xC0F55 (Size: 0x1)
+- [...]
+- **Chunk Count:** 0x1451AF - 0x1451B1 (Size: 0x2)
+- [...]
+- **Sign Text:** 0x14904 - 0x1537C (Size: 0x86*20 signs = 0xA78 // Text is 127 char long)
+- **Greeting Stations Text:** 0x1537C - 0x188EC (Size: 0xE4 *60 signs = 0x3570 // Text is 216 char long)
+- [...]
+- **Chests:** 0x2467CC - 0x2476CC (Size: 30 slots * 4 bytes * 32 chests = 0xF00) [*1]
+- [...]
+- **Display Stands:** 0x2486BC - 0x2488BC (Size: 4 bytes * 128 displays =  0x200)
+- **Armour Stands:** 0x2488BC - 0x24893C (Size: 4 bytes * 32 displays =  0x80)
+- **Food Display:**  0x24893C- 0x2489BC (Size: 4 bytes * 32 displays =  0x80)
+- **Decorative Food:**  0x2489BC - 0x248A3C (Size: 4 bytes * 32 displays =  0x80)
+- **Pet Bowl:**  0x248A3C - 0x248ABC (Size: 4 bytes * 32 displays =  0x80)
+- **Wardrobes:** 0x248ABC - 0x24A8BC (Size: 30 slots * 4 bytes * 64 chests = 0x1E00)
+- **Price Tags:**  0x24A8BC - 0x24A93C (Size: 4 bytes * 32 displays =  0x80)
+- [...]
+- **Cupboards:** 0x24A9B0- 0x24B130 (Size: 30 slots * 4 bytes * 16 chests = 0x780)
+- **Drawers:** 0x24B134- 0x24C034 (Size: 30 slots * 4 bytes * 32 chests = 0xF00)
+- **Drinks:** 0x24C034- 0x24C0B4 (Size: 4 bytes * 32 displays =  0x80)
+- **Bag Items:** 0x24C0B4 - 0x24C780 (Size: 4 bytes * 435 items (15+10cols * 6rows * 7pages)=  0x6CC)
+- [...]
+- **Virtual Grid/ Chunk Grid:** 0x24C7C1 - 0x24E7C1 (Size: 64*64 chunks * 2 bytes = 0x2000)
+- [...]
+- **Virtual Chunk Count:** 0x24C7C5 - 0x24C7C6 (Size: 0x2)
+- [...]
+- **Item Count?:** 0x24C7CD - 0x24C7CE (Size: 0x2)
+- [...]
+- **Item Data:** 0x24E7D1 - 0x150E7D1 (Size: 0xC8000 items * 24 bytes = 0x12C0000)
+- **Item Offsets:** 0x150E7D1 - 0x182E7D1 (Size: 0xC8000 items * 4 bytes = 0x320000)
+- [...]
+- **Block Data:** 0x183FEF0 - END (Size: N chunks * 32x * 32z * 96y * 2 bytes)
+---
+*1 -> There is more space for chest storage, untested, [here is more info](https://gamefaqs.gamespot.com/switch/215336-dragon-quest-builders-2/faqs/79136/soft-limits) (including the data on the limits of storage items)
