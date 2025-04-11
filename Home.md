@@ -1,1 +1,1 @@
-Welcome to the DQB2IslandEditor wiki!
+I will attempt to recolect DQB2 technical information here.
