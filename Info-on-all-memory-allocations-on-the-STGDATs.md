@@ -72,7 +72,7 @@
 - [...]
 - **Virtual Chunk Count:** 0x24E7C5 - 0x24E7C6 (Size: 0x2)
 - [...]
-- **Item Count?:** 0x24E7CD - 0x24E7CE (Size: 0x2)
+- **Item Count:** 0x24E7CD - 0x24E7CE (Size: 0x2)
 - [...]
 - **Item Data:** 0x24E7D1 - 0x150E7D1 (Size: 0xC8000 items * 24 bytes = 0x12C0000)
 - **Item Offsets:** 0x150E7D1 - 0x182E7D1 (Size: 0xC8000 items * 4 bytes = 0x320000)
