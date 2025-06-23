@@ -21,11 +21,13 @@
 - *[...] More of 0x00 followed by 0x20ish bytes of value*
 - *0x12DD4 - 0x13014: 0xFF, 0x7F, 7 * 0x00 (Size: 0x9 * 64pages = 0x240)*
 - *0x13014 - 1310C: 0xFF separated by 8 * 0xFF (Size: 0x8 * 31pages + 0x1 = 0xF9)*
-- *0x1310D - 0x1319B: Values, (Counting up) (Size: 0x9 * 16 = 0x90)*
-- *0x1319B - 0x13E08: 0x00*
-- *0x13E09 - 0x14903: Values, default is 0xC8 0x00... (Size: 0x16 * 0x4FE?pages = 0xAFA ?)*
-- *0x14903 - 0x1537B:  Values, default is 0xCC 0x00...  (Size: 0x86 * 20 pages = 0xA78)*
-- *[...] More of 0x00 followed by 0x20ish bytes of value*
+- **Magnet Block Data:** 0x1310D - 0x1430D (Size: 0x12*256 blocks= 0x1200)
+- [...]
+- **Sign Text:** 0x148FE - 0x15376 (Size: 0x86*20 signs = 0xA78 // Text is 127 char long)
+- **Scarecrow Data:** 0x15376 - 0x15536 (Size: 0x07*64 scarecrows = 0x1C0)
+- [...]
+- **Greeting Stations Text:** 0x1637C - 0x19C7C (Size: 0xE4 *64 signs = 0x3900 // Text is 216 char long)
+- [...]
 - *0x1C018 - 0x1C01A: 0xFF 0xFF*
 - *0x1C01A - 0x24A7E: 0x00*
 - *0x24A7E- 0x24C3E: 0x00 * 8, 0xFF * 6 (Size: 0xE * 32pages = 0x1C0)*
@@ -34,6 +36,8 @@
 - *0x29100 - 0x29C7C: 0x00*
 - *0x29C7C- 0x2A60F: Values, default is 2 * 0x00, 5 * 0xFF (Size: 0x7 * 352pages = 0x9A0)*
 -(This repeats 2 more times, up until 2C860) //These are flags. Each island seems to have a group (ioa goes from 2 to 6, etc). Clearing them will make cutscenes play.
+- [...]
+- **Field Data:** 0x2CA9C - 0x2CF1C (Size: 0x12*64 scarecrows = 0x480)
 - [...]
 - **Gratitude Points (Duplicate):** 0xC0ECC - 0xC0ED0 (Size: 0x4)
 - [...]
@@ -44,11 +48,8 @@
 - [...]
 - **Chunk Count:** 0x1451AF - 0x1451B1 (Size: 0x2)
 - [...]
-- **Sign Text:** 0x14904 - 0x1537C (Size: 0x86*20 signs = 0xA78 // Text is 127 char long)
-- **Greeting Stations Text:** 0x1537C - 0x188EC (Size: 0xE4 *60 signs = 0x3570 // Text is 216 char long)
-- [...]
 - **Chests:** 0x2467CC - 0x2476CC (Size: 30 slots * 4 bytes * 32 chests = 0xF00) [*1]
-- [...]
+- [... 0xff0 size]
 - **Display Stands:** 0x2486BC - 0x2488BC (Size: 4 bytes * 128 displays =  0x200)
 - **Armour Stands:** 0x2488BC - 0x24893C (Size: 4 bytes * 32 displays =  0x80)
 - **Food Display:**  0x24893C- 0x2489BC (Size: 4 bytes * 32 displays =  0x80)
@@ -56,7 +57,7 @@
 - **Pet Bowl:**  0x248A3C - 0x248ABC (Size: 4 bytes * 32 displays =  0x80)
 - **Wardrobes:** 0x248ABC - 0x24A8BC (Size: 30 slots * 4 bytes * 64 chests = 0x1E00)
 - **Price Tags:**  0x24A8BC - 0x24A93C (Size: 4 bytes * 32 displays =  0x80)
-- [...]
+- [... 0x74 size]
 - **Cupboards:** 0x24A9B0- 0x24B130 (Size: 30 slots * 4 bytes * 16 chests = 0x780)
 - **Drawers:** 0x24B134- 0x24C034 (Size: 30 slots * 4 bytes * 32 chests = 0xF00)
 - **Drinks:** 0x24C034- 0x24C0B4 (Size: 4 bytes * 32 displays =  0x80)
