@@ -50,6 +50,8 @@
 - [...]
 - **Chunk Count:** 0x1451AF - 0x1451B1 (Size: 0x2)
 - [...]
+- **Dropped Items:** 0x24334C - 0x245C50 (Size: 0x15 bytes * 500 drops = 0x2904)
+- [...]
 - **Chests:** 0x2467CC - 0x2476CC (Size: 30 slots * 4 bytes * 32 chests = 0xF00) [*1]
 - [... 0xff0 size]
 - **Display Stands:** 0x2486BC - 0x2488BC (Size: 4 bytes * 128 displays =  0x200)
