@@ -7,7 +7,7 @@
 - **Player Name:** 0xCD - ??? (Size not fully tested, may be 28/30?)
 ### BODY (0x110) 
 //What is in *italics* is from a IoA file generated with the minimum required data.
-- *0x0-0x10: Values*
+- **Double-precision timers:** 0x00 - 0x0F (There are 2 of them, they do not increment in menus but do in gameplay. They are not in sync but seem to increase in the same increment.)
 - *0x10-0x8350: 0x24 bytes of 0x00 followed by 0x12C bytes of 0xFF (Size: 0x150size * 100pages = 0x8340)*
 - *0x8350 - 0x8AC0: 0x00 (Size: 0x770)*
 - *0x8AC0 - 0x8AD0: Values(Size: 0x10)*
