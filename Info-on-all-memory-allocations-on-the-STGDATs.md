@@ -1,8 +1,8 @@
 ## Here is all of the memory regions we have found as of now for the STGDAT:
 ### HEADER (0x000)
 - **aerCÝ:** 0x0 - 0x5 
-- **STGDAT size:** 0x10 - 0x13 (This value is the one the game uses for the malloc of the file. If too small the island will truncate.)
-- **Save file Key:** 0x80 - 0x83 (This value is stored in the CMNDAT and STGDAT in the same location. KEY must be the same as the STGDAT key else it will not load.)
+- **STGDAT size:** 0x10 - 0x14 (This value is the one the game uses for the malloc of the file. If too small the island will truncate.)
+- **Save file Key:** 0x80 - 0x84 (This value is stored in the CMNDAT and STGDAT in the same location. KEY must be the same as the STGDAT key else it will not load.)
 - **Island Number:** 0xC8 (Corresponds to the STGDAT number)
 - **Player Name:** 0xCD - ??? (Size not fully tested, may be 28/30?)
 ### BODY (0x110) 
@@ -53,7 +53,8 @@
 - **Dropped Items:** 0x24334C - 0x245C50 (Size: 0x15 bytes * 500 drops = 0x2904)
 - [...]
 - **Chests:** 0x2467CC - 0x2476CC (Size: 30 slots * 4 bytes * 32 chests = 0xF00) [*1]
-- [... 0xff0 size]
+- **Story chests:** 0x2476CC - 0x247B7C (Size: 30 slots * 4 bytes * 10 extra chests = 0x4B0) [*1]
+- [... 0xb40 size]
 - **Display Stands:** 0x2486BC - 0x2488BC (Size: 4 bytes * 128 displays =  0x200)
 - **Armour Stands:** 0x2488BC - 0x24893C (Size: 4 bytes * 32 displays =  0x80)
 - **Food Display:**  0x24893C- 0x2489BC (Size: 4 bytes * 32 displays =  0x80)
