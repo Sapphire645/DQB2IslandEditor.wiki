@@ -1,6 +1,7 @@
-## Here is all of the memory regions I have found as of now for the STGDAT:
+## Here is all of the memory regions we have found as of now for the STGDAT:
 ### HEADER (0x000)
 - **aerCÝ:** 0x0 - 0x5 
+- **STGDAT size:** 0x10 - 0x13 (This value is the one the game uses for the malloc of the file. If too small the island will truncate.)
 - **Player Name:** 0xCD - ??? (Size not fully tested, may be 28/30?)
 ### BODY (0x110) 
 //What is in *italics* is from a IoA file generated with the minimum required data.
